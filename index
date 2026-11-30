@@ -1,0 +1,1983 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#F08F85" />
+  <meta name="description" content="Official Privacy Policy for Aura Music, an offline-first Android audio player developed by Md Ismail (CybroTechnology)." />
+  <title>Privacy Policy — Aura Music</title>
+  <style>
+    :root {
+      --coral: #F08F85;
+      --coral-strong: #DE7469;
+      --coral-soft: rgba(240, 143, 133, 0.12);
+      --coral-border: rgba(240, 143, 133, 0.34);
+      --bg: #FCFAF9;
+      --surface: #FFFFFF;
+      --surface-muted: #F7F3F2;
+      --text: #1E1E24;
+      --text-secondary: #5B5B66;
+      --text-muted: #7C7C88;
+      --border: #EAE4E2;
+      --shadow-sm: 0 2px 10px rgba(30, 30, 36, 0.04);
+      --shadow-md: 0 10px 30px rgba(30, 30, 36, 0.05);
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+    }
+
+    html[lang="bn"] {
+      --font-sans: "Noto Sans Bengali", "Hind Siliguri", "SolaimanLipi", "Kalpurush", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    html[lang="zh"] {
+      --font-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "WenQuanYi Micro Hei", sans-serif;
+    }
+
+    html[lang="ar"] {
+      --font-sans: "Noto Sans Arabic", "Geeza Pro", "Segoe UI", Tahoma, Arial, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    a {
+      color: var(--coral-strong);
+      text-decoration: none;
+      transition: color 0.18s ease, opacity 0.18s ease;
+    }
+
+    a:hover, a:focus-visible {
+      text-decoration: underline;
+    }
+
+    button, select {
+      font-family: inherit;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--coral);
+      outline-offset: 2px;
+    }
+
+    /* Top Navigation Bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .brand:hover {
+      text-decoration: none;
+    }
+
+    .brand-mark {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: var(--coral);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(240, 143, 133, 0.28);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .brand-name {
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      line-height: 1.2;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .brand-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.3;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .lang-picker-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--surface-muted);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px 12px;
+      min-height: 40px;
+    }
+
+    .lang-picker-wrap svg {
+      width: 16px;
+      height: 16px;
+      color: var(--coral-strong);
+      flex-shrink: 0;
+    }
+
+    .lang-select {
+      appearance: none;
+      -webkit-appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--text);
+      font-size: 13.5px;
+      font-weight: 600;
+      padding-inline-end: 4px;
+      cursor: pointer;
+      min-height: 30px;
+    }
+
+    /* Page Container */
+    .container {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+
+    /* Hero Card */
+    .hero-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 32px 28px;
+      box-shadow: var(--shadow-md);
+      margin-bottom: 24px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: var(--coral-soft);
+      border: 1px solid var(--coral-border);
+      color: var(--coral-strong);
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      margin-bottom: 14px;
+    }
+
+    .hero-badge-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--coral);
+    }
+
+    .hero-title {
+      margin: 0 0 10px;
+      font-size: clamp(26px, 4vw, 34px);
+      line-height: 1.24;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+
+    .hero-lead {
+      margin: 0 0 22px;
+      font-size: 16px;
+      color: var(--text-secondary);
+      max-width: 72ch;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+
+    .meta-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .meta-item strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    /* Quick Highlights Grid */
+    .highlights {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .highlight-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .highlight-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--coral-soft);
+      color: var(--coral-strong);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 10px;
+    }
+
+    .highlight-title {
+      margin: 0 0 4px;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .highlight-desc {
+      margin: 0;
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: var(--text-secondary);
+    }
+
+    /* Main Content + Sidebar Grid */
+    .layout-grid {
+      display: grid;
+      grid-template-columns: 260px minmax(0, 1fr);
+      gap: 24px;
+      align-items: start;
+    }
+
+    /* Table of Contents */
+    .toc-card {
+      position: sticky;
+      top: 84px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .toc-heading {
+      margin: 0 0 12px;
+      font-size: 12.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+    }
+
+    .toc-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .toc-link {
+      display: block;
+      padding: 8px 10px;
+      border-radius: 9px;
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      border-inline-start: 2px solid transparent;
+      transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+    }
+
+    .toc-link:hover, .toc-link.active {
+      background: var(--coral-soft);
+      color: var(--coral-strong);
+      border-inline-start-color: var(--coral);
+      text-decoration: none;
+    }
+
+    /* Policy Document Card */
+    .policy-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .policy-section {
+      padding: 24px 0;
+      border-bottom: 1px solid var(--border);
+      scroll-margin-top: 88px;
+    }
+
+    .policy-section:first-child {
+      padding-top: 4px;
+    }
+
+    .policy-section:last-child {
+      border-bottom: none;
+      padding-bottom: 4px;
+    }
+
+    .section-title {
+      margin: 0 0 12px;
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.35;
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .section-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 26px;
+      height: 26px;
+      padding: 0 7px;
+      border-radius: 8px;
+      background: var(--coral-soft);
+      color: var(--coral-strong);
+      font-size: 13px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .policy-section p {
+      margin: 0 0 12px;
+      color: var(--text-secondary);
+    }
+
+    .policy-section p:last-child {
+      margin-bottom: 0;
+    }
+
+    .policy-list {
+      margin: 10px 0 12px;
+      padding-inline-start: 20px;
+      color: var(--text-secondary);
+    }
+
+    .policy-list li {
+      margin-bottom: 8px;
+    }
+
+    .policy-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .policy-list strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    /* Permissions Grid */
+    .perm-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .perm-item {
+      background: var(--surface-muted);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 14px;
+    }
+
+    .perm-name {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text);
+      margin: 0 0 4px;
+    }
+
+    .perm-code {
+      display: inline-block;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 11.5px;
+      color: var(--coral-strong);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 2px 7px;
+      margin-bottom: 7px;
+      direction: ltr;
+      unicode-bidi: isolate;
+    }
+
+    .perm-desc {
+      margin: 0;
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: var(--text-secondary);
+    }
+
+    /* Notice Callout */
+    .callout {
+      margin-top: 14px;
+      padding: 14px 16px;
+      border-radius: var(--radius-sm);
+      background: var(--coral-soft);
+      border-inline-start: 3px solid var(--coral);
+      color: var(--text);
+      font-size: 14.5px;
+      line-height: 1.6;
+    }
+
+    /* Contact Card */
+    .contact-box {
+      margin-top: 16px;
+      background: var(--surface-muted);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .contact-details {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      min-width: 0;
+    }
+
+    .contact-details strong {
+      font-size: 15px;
+      color: var(--text);
+    }
+
+    .contact-email {
+      font-size: 14.5px;
+      color: var(--text-secondary);
+      word-break: break-word;
+      direction: ltr;
+      unicode-bidi: isolate;
+      text-align: start;
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.16s ease, transform 0.12s ease, border-color 0.16s ease;
+      text-decoration: none;
+    }
+
+    .btn:hover {
+      text-decoration: none;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background: var(--coral);
+      color: #FFFFFF;
+    }
+
+    .btn-primary:hover {
+      background: var(--coral-strong);
+      color: #FFFFFF;
+    }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--text);
+      border-color: var(--border);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--coral);
+      color: var(--coral-strong);
+    }
+
+    /* Footer */
+    .footer {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 22px 20px 36px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+
+    .footer-links {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .back-top-btn {
+      background: var(--surface);
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 7px 14px;
+      min-height: 36px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: border-color 0.16s ease, color 0.16s ease;
+    }
+
+    .back-top-btn:hover {
+      border-color: var(--coral);
+      color: var(--coral-strong);
+    }
+
+    /* Mobile & Tablet Responsive */
+    @media (max-width: 900px) {
+      .layout-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .toc-card {
+        position: static;
+      }
+
+      .toc-list {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+
+      .toc-link {
+        border-inline-start: none;
+        border: 1px solid var(--border);
+        background: var(--surface-muted);
+        padding: 7px 12px;
+        font-size: 13px;
+      }
+
+      .toc-link.active, .toc-link:hover {
+        border-color: var(--coral-border);
+      }
+    }
+
+    @media (max-width: 720px) {
+      .highlights {
+        grid-template-columns: 1fr;
+      }
+
+      .perm-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-card {
+        padding: 22px 18px;
+      }
+
+      .policy-card {
+        padding: 20px 18px;
+      }
+
+      .section-title {
+        font-size: 18px;
+      }
+
+      .contact-actions {
+        width: 100%;
+      }
+
+      .btn {
+        flex: 1 1 auto;
+      }
+    }
+
+    @media print {
+      .topbar, .toc-card, .back-top-btn, .contact-actions {
+        display: none !important;
+      }
+      body {
+        background: #FFFFFF;
+      }
+      .hero-card, .policy-card, .highlight-card {
+        box-shadow: none;
+      }
+      .layout-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top" aria-label="Aura Music Privacy Policy">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M12 3V14.55C11.41 14.21 10.73 14 10 14C7.79 14 6 15.79 6 18C6 20.21 7.79 22 10 22C12.21 22 14 20.21 14 18V7H18V3H12Z" fill="#FFFFFF"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name" id="brandName">Aura Music</span>
+          <span class="brand-sub" id="brandSub">Privacy &amp; Data Protection</span>
+        </span>
+      </a>
+
+      <div class="lang-picker-wrap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"></circle>
+          <line x1="2" y1="12" x2="22" y2="12"></line>
+          <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+        </svg>
+        <select id="languageSelect" class="lang-select" aria-label="Select Language">
+          <option value="en">English</option>
+          <option value="bn">বাংলা</option>
+          <option value="zh">简体中文</option>
+          <option value="ar">العربية</option>
+          <option value="es">Español</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="top">
+    <section class="hero-card">
+      <div class="hero-badge">
+        <span class="hero-badge-dot" aria-hidden="true"></span>
+        <span id="heroBadge">Official Policy</span>
+      </div>
+      <h1 class="hero-title" id="heroTitle">Privacy Policy for Aura Music</h1>
+      <p class="hero-lead" id="heroLead"></p>
+      <div class="hero-meta">
+        <span class="meta-item"><strong id="effectiveLabel">Effective Date:</strong> <span id="effectiveValue"></span></span>
+        <span class="meta-item"><strong id="developerLabel">Developer:</strong> <span id="developerValue">Md Ismail (CybroTechnology)</span></span>
+        <span class="meta-item"><strong id="platformLabel">Platform:</strong> <span id="platformValue">Android</span></span>
+      </div>
+    </section>
+
+    <section class="highlights" id="highlightsContainer" aria-label="Privacy Highlights"></section>
+
+    <div class="layout-grid">
+      <aside class="toc-card" aria-label="Table of Contents">
+        <h2 class="toc-heading" id="tocTitle">On This Page</h2>
+        <nav>
+          <ul class="toc-list" id="tocList"></ul>
+        </nav>
+      </aside>
+
+      <article class="policy-card" id="policySections"></article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div id="footerCopyright"></div>
+    <div class="footer-links">
+      <a id="footerAppsLink" href="https://mdiismaiofficial101.github.io/CybroTechnology/" target="_blank" rel="noopener noreferrer"></a>
+      <button type="button" class="back-top-btn" id="backTopBtn"></button>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      "use strict";
+
+      var STORAGE_KEY = "aura_music_privacy_lang";
+      var DEVELOPER_EMAIL = "cybrotechnology1@gmail.com";
+      var DEVELOPER_URL = "https://mdiismaiofficial101.github.io/CybroTechnology/";
+      var FIREBASE_PRIVACY_URL = "https://policies.google.com/privacy";
+
+      var TRANSLATIONS = {
+        en: {
+          dir: "ltr",
+          htmlLang: "en",
+          pageTitle: "Privacy Policy — Aura Music",
+          metaDescription: "Official Privacy Policy for Aura Music, an offline-first Android audio player developed by Md Ismail (CybroTechnology).",
+          langLabel: "Select language",
+          brandName: "Aura Music",
+          brandSub: "Privacy & Data Protection",
+          heroBadge: "Official Privacy Policy",
+          heroTitle: "Privacy Policy for Aura Music",
+          heroLead: "Your music belongs on your device. This Privacy Policy clearly explains what information Aura Music accesses on Android, how preferences and diagnostics work, and how your privacy stays protected.",
+          effectiveLabel: "Effective Date:",
+          effectiveValue: "November 30, 2026",
+          developerLabel: "Developer:",
+          developerValue: "Md Ismail (CybroTechnology)",
+          platformLabel: "Platform:",
+          platformValue: "Android (Offline Audio Player)",
+          tocTitle: "On This Page",
+          highlights: [
+            {
+              icon: "shield",
+              title: "Offline Audio Stays Local",
+              desc: "Your songs, playlists, artwork, and custom lyrics remain stored on your device and are never uploaded to external servers."
+            },
+            {
+              icon: "lock",
+              title: "No Account Required",
+              desc: "Aura Music works without sign-in, passwords, contacts access, location tracking, camera access, or microphone recording."
+            },
+            {
+              icon: "pulse",
+              title: "Privacy-First Diagnostics",
+              desc: "Limited, aggregated app usage and crash-prevention diagnostics via Firebase Analytics help us keep playback reliable."
+            }
+          ],
+          sections: [
+            {
+              id: "overview",
+              title: "Overview & Scope",
+              paragraphs: [
+                "Aura Music is an offline-first local audio player application developed and published by Md Ismail (CybroTechnology). We built Aura Music so you can listen to your personal music collection with high-quality equalizer tools, custom lyrics, playlists, and home screen widgets without creating an account.",
+                "This Privacy Policy applies to the Aura Music Android application and explains what data the app handles locally on your device, what limited technical diagnostics may be processed, and the rights and controls available to you."
+              ]
+            },
+            {
+              id: "local-data",
+              title: "Local Audio Files & Device-Only Storage",
+              paragraphs: [
+                "Aura Music scans and plays audio tracks stored locally on your Android device through the system MediaStore framework. We never upload, copy, share, or sell your personal music files or listening library.",
+                "The following user data is stored exclusively inside local app storage (Android Room database and DataStore) on your device:"
+              ],
+              list: [
+                "<strong>Media Library Index:</strong> Track titles, artist and album names, durations, album artwork references, and local file URIs needed to display and play your songs.",
+                "<strong>Playlists & Listening History:</strong> Custom playlists, favorite tracks, recently played counts, queue state, and playback resume position.",
+                "<strong>Lyrics & Audio Settings:</strong> Plain-text or LRC synchronized lyrics you add, hidden track lists, 5-band Equalizer curves, Bass Boost, Virtualizer levels, sleep timer, theme, and language preferences."
+              ],
+              callout: "Uninstalling Aura Music deletes locally stored app preferences and databases from your device (subject to your Android system backup settings). Your original audio files in device storage remain untouched."
+            },
+            {
+              id: "permissions",
+              title: "Android Permissions We Request",
+              paragraphs: [
+                "Aura Music requests only the Android permissions strictly necessary to discover local audio files, deliver uninterrupted background playback, and apply real-time audio effects:"
+              ],
+              permissions: [
+                {
+                  name: "Audio & Storage Access",
+                  code: "READ_MEDIA_AUDIO / READ_EXTERNAL_STORAGE",
+                  desc: "Reads local music files and metadata from your device storage so your library can load and play offline."
+                },
+                {
+                  name: "Playback Notifications",
+                  code: "POST_NOTIFICATIONS",
+                  desc: "Displays media controls on your lock screen and notification shade, plus optional new-music alerts when enabled."
+                },
+                {
+                  name: "Background Playback & Wake Lock",
+                  code: "FOREGROUND_SERVICE_MEDIA_PLAYBACK / WAKE_LOCK",
+                  desc: "Keeps audio playing smoothly when you switch apps or turn off your screen."
+                },
+                {
+                  name: "Audio Effects Control",
+                  code: "MODIFY_AUDIO_SETTINGS",
+                  desc: "Enables the built-in 5-band Equalizer, Bass Boost, and Virtualizer audio processing during playback."
+                },
+                {
+                  name: "Network Access",
+                  code: "INTERNET",
+                  desc: "Used only for Firebase Analytics stability diagnostics and opening external links you explicitly tap, such as this Privacy Policy."
+                }
+              ]
+            },
+            {
+              id: "analytics",
+              title: "App Diagnostics & Firebase Analytics",
+              paragraphs: [
+                "To detect playback errors, improve stability on different Android devices, and understand which screens or features are most useful, Aura Music uses Google Firebase Analytics.",
+                "Analytics events record general technical interactions—such as screen visits, feature usage (for example, Equalizer or Search opened), playback error codes, app language, and voluntary in-app feedback—in aggregated form.",
+                "Firebase Analytics never accesses, scans, or transmits your audio files, file paths, personal lyrics, or personal identity. We do not use third-party advertising networks or cross-app ad tracking SDKs."
+              ]
+            },
+            {
+              id: "third-party",
+              title: "Third-Party Services & External Links",
+              paragraphs: [
+                "When you open external pages from inside the app—such as our Privacy Policy or the \"Install More Apps\" link to CybroTechnology's website—those pages open in your device browser and are governed by their respective policies.",
+                "Google Firebase services operate under Google's Privacy Policy, which you can review at policies.google.com/privacy."
+              ],
+              links: [
+                { label: "Google Privacy Policy", url: FIREBASE_PRIVACY_URL },
+                { label: "CybroTechnology Official Page", url: DEVELOPER_URL }
+              ]
+            },
+            {
+              id: "children",
+              title: "Children's Privacy",
+              paragraphs: [
+                "Aura Music does not require registration and does not knowingly collect personal information (such as names, email addresses, or precise location) from children under 13 years of age or under the applicable age of digital consent in your region.",
+                "If you are a parent or guardian and believe a child has sent personal information through direct support email, please contact us so we can promptly delete that correspondence."
+              ]
+            },
+            {
+              id: "rights",
+              title: "Your Privacy Controls & Choices",
+              paragraphs: [
+                "You remain in full control of your data and permissions at all times:"
+              ],
+              list: [
+                "<strong>Manage Permissions:</strong> Grant or revoke audio storage and notification permissions anytime from Android Settings → Apps → Aura Music → Permissions.",
+                "<strong>Clear In-App Data:</strong> Edit or remove saved lyrics, unhide tracks, manage playlists, or clear all app data from Android App Info settings.",
+                "<strong>Direct Inquiries:</strong> Contact developer Md Ismail (CybroTechnology) anytime with questions about this Privacy Policy or data handling."
+              ]
+            },
+            {
+              id: "changes",
+              title: "Changes to This Privacy Policy",
+              paragraphs: [
+                "We may update this Privacy Policy from time to time to reflect new features, legal requirements, or Android platform updates. Whenever changes are made, we will update the Effective Date at the top of this page.",
+                "Continued use of Aura Music after updates take effect indicates acceptance of the revised Privacy Policy."
+              ]
+            },
+            {
+              id: "contact",
+              title: "Contact Us",
+              paragraphs: [
+                "If you have any questions, feedback, or privacy requests regarding Aura Music, please reach out directly to developer Md Ismail (CybroTechnology):"
+              ],
+              isContact: true
+            }
+          ],
+          contactOrg: "Md Ismail — CybroTechnology (Aura Music Support)",
+          contactEmailBtn: "Email Support",
+          contactCopyBtn: "Copy Email",
+          contactCopiedMsg: "Copied!",
+          footerCopyright: "© 2026 Md Ismail • CybroTechnology • Aura Music. All rights reserved.",
+          footerAppsLink: "More Apps by CybroTechnology",
+          backTopBtn: "Back to Top ↑"
+        },
+
+        bn: {
+          dir: "ltr",
+          htmlLang: "bn",
+          pageTitle: "গোপনীয়তা নীতি (Privacy Policy) — Aura Music",
+          metaDescription: "Md Ismail (CybroTechnology) নির্মিত অফলাইন অ্যান্ড্রয়েড অডিও প্লেয়ার Aura Music-এর অফিশিয়াল গোপনীয়তা নীতি।",
+          langLabel: "ভাষা নির্বাচন করুন",
+          brandName: "Aura Music",
+          brandSub: "গোপনীয়তা ও ডেটা সুরক্ষা",
+          heroBadge: "অফিশিয়াল গোপনীয়তা নীতি",
+          heroTitle: "Aura Music-এর গোপনীয়তা নীতি",
+          heroLead: "আপনার মিউজিক আপনার ডিভাইসেই নিরাপদ থাকে। এই গোপনীয়তা নীতিতে স্পষ্টভাবে ব্যাখ্যা করা হয়েছে Aura Music অ্যান্ড্রয়েড অ্যাপ কী কী অনুমতি ব্যবহার করে, আপনার পছন্দ ও সেটিংস কীভাবে সংরক্ষিত হয় এবং কীভাবে আপনার ব্যক্তিগত তথ্য সুরক্ষিত রাখা হয়।",
+          effectiveLabel: "কার্যকর তারিখ:",
+          effectiveValue: "৩০ নভেম্বর, ২০২৬",
+          developerLabel: "ডেভেলপার:",
+          developerValue: "Md Ismail (CybroTechnology)",
+          platformLabel: "প্ল্যাটফর্ম:",
+          platformValue: "অ্যান্ড্রয়েড (অফলাইন অডিও প্লেয়ার)",
+          tocTitle: "এই পৃষ্ঠার সূচি",
+          highlights: [
+            {
+              icon: "shield",
+              title: "অফলাইন অডিও ডিভাইসেই থাকে",
+              desc: "আপনার গান, প্লেলিস্ট, অ্যালবাম কভার এবং সংরক্ষিত লিরিক্স আপনার ফোনেই থাকে; কোনো এক্সটার্নাল সার্ভারে আপলোড করা হয় না।"
+            },
+            {
+              icon: "lock",
+              title: "লগইন বা অ্যাকাউন্টের প্রয়োজন নেই",
+              desc: "Aura Music চালাতে কোনো অ্যাকাউন্ট, পাসওয়ার্ড, কন্টাক্ট, লোকেশন, ক্যামেরা বা মাইক্রোফোন অ্যাক্সেসের প্রয়োজন হয় না।"
+            },
+            {
+              icon: "pulse",
+              title: "নিরাপদ অ্যাপ ডায়াগনস্টিক্স",
+              desc: "অ্যাপ ক্র্যাশ কমানো ও প্লেব্যাক আরও নির্ভরযোগ্য করতে Firebase Analytics-এর মাধ্যমে সীমিত সামগ্রিক কারিগরি তথ্য ব্যবহৃত হয়।"
+            }
+          ],
+          sections: [
+            {
+              id: "overview",
+              title: "সারসংক্ষেপ ও পরিধি",
+              paragraphs: [
+                "Aura Music হলো Md Ismail (CybroTechnology)-এর তৈরি ও প্রকাশিত একটি অফলাইন-ভিত্তিক অ্যান্ড্রয়েড মিউজিক প্লেয়ার অ্যাপ। আমরা অ্যাপটি এমনভাবে তৈরি করেছি যাতে কোনো অ্যাকাউন্ট ছাড়াই আপনি ইকুয়ালাইজার, লিরিক্স, প্লেলিস্ট এবং হোম স্ক্রিন উইজেটসহ আপনার নিজস্ব অডিও সংগ্রহ শুনতে পারেন।",
+                "এই গোপনীয়তা নীতি Aura Music অ্যান্ড্রয়েড অ্যাপের ক্ষেত্রে প্রযোজ্য এবং অ্যাপটি কীভাবে ডিভাইসের লোকাল ডেটা ও সীমিত কারিগরি ডায়াগনস্টিক্স ব্যবহার করে তা বিস্তারিতভাবে তুলে ধরে।"
+              ]
+            },
+            {
+              id: "local-data",
+              title: "লোকাল অডিও ফাইল ও ডিভাইস স্টোরেজ",
+              paragraphs: [
+                "Aura Music কেবল আপনার অ্যান্ড্রয়েড ডিভাইসে সংরক্ষিত অডিও ফাইলগুলো MediaStore সিস্টেমের মাধ্যমে স্ক্যান ও প্লে করে। আমরা কখনোই আপনার ব্যক্তিগত মিউজিক ফাইল বা অডিও লাইব্রেরি আপলোড, কপি, শেয়ার বা বিক্রি করি না।",
+                "নিম্নলিখিত তথ্যগুলো সম্পূর্ণভাবে আপনার ডিভাইসের ভেতরেই (Android Room ডেটাবেস ও DataStore) সংরক্ষিত থাকে:"
+              ],
+              list: [
+                "<strong>মিডিয়া লাইব্রেরি তথ্য:</strong> গানের শিরোনাম, শিল্পী ও অ্যালবামের নাম, গানের দৈর্ঘ্য, অ্যালবাম আর্ট এবং প্লেব্যাকের জন্য প্রয়োজনীয় লোকাল ফাইল URI।",
+                "<strong>প্লেলিস্ট ও প্লেব্যাক তথ্য:</strong> আপনার তৈরি করা প্লেলিস্ট, প্রিয় গান (Favorites), রিসেন্টলি প্লেড তালিকা, কিউ ও শেষ শোনা গানের অবস্থান।",
+                "<strong>লিরিক্স ও অডিও সেটিংস:</strong> আপনার যোগ করা সাধারণ বা LRC সিনক্রোনাইজড লিরিক্স, লুকানো গানের তালিকা, ৫-ব্যান্ড ইকুয়ালাইজার প্রিসেট, Bass Boost, Virtualizer, স্লিপ টাইমার, থিম ও ভাষার পছন্দ।"
+              ],
+              callout: "আপনি Aura Music আনইনস্টল করলে অ্যাপের ভেতরে সংরক্ষিত ডেটাবেস ও সেটিংস মুছে যাবে (আপনার অ্যান্ড্রয়েড সিস্টেম ব্যাকআপ সেটিংস সাপেক্ষে)। তবে আপনার ফোনের আসল অডিও ফাইলগুলো সম্পূর্ণ অক্ষত থাকবে।"
+            },
+            {
+              id: "permissions",
+              title: "আমরা যে অ্যান্ড্রয়েড অনুমতিগুলো চাই",
+              paragraphs: [
+                "অফলাইনে গান খুঁজে বের করা, ব্যাকগ্রাউন্ডে নির্বিঘ্ন প্লেব্যাক চালু রাখা এবং অডিও ইফেক্ট প্রয়োগ করার জন্য কেবল প্রয়োজনীয় অনুমতিগুলোই চাওয়া হয়:"
+              ],
+              permissions: [
+                {
+                  name: "অডিও ও স্টোরেজ অ্যাক্সেস",
+                  code: "READ_MEDIA_AUDIO / READ_EXTERNAL_STORAGE",
+                  desc: "আপনার ডিভাইসে থাকা অডিও ফাইল ও মেটাডেটা খুঁজে বের করে অফলাইনে প্লে করার জন্য।"
+                },
+                {
+                  name: "প্লেব্যাক নোটিফিকেশন",
+                  code: "POST_NOTIFICATIONS",
+                  desc: "লক স্ক্রিন ও নোটিফিকেশন বারে মিউজিক কন্ট্রোল দেখানো এবং চালু থাকলে নতুন গানের সতর্কবার্তা দেখানোর জন্য।"
+                },
+                {
+                  name: "ব্যাকগ্রাউন্ড প্লেব্যাক ও ওয়েক লক",
+                  code: "FOREGROUND_SERVICE_MEDIA_PLAYBACK / WAKE_LOCK",
+                  desc: "অন্য অ্যাপ ব্যবহার করার সময় বা স্ক্রিন বন্ধ থাকলেও গান নিরবচ্ছিন্নভাবে চালু রাখার জন্য।"
+                },
+                {
+                  name: "অডিও ইফেক্ট নিয়ন্ত্রণ",
+                  code: "MODIFY_AUDIO_SETTINGS",
+                  desc: "বিল্ট-ইন ৫-ব্যান্ড ইকুয়ালাইজার, Bass Boost এবং Virtualizer সাউন্ড ইফেক্ট চালানোর জন্য।"
+                },
+                {
+                  name: "ইন্টারনেট অ্যাক্সেস",
+                  code: "INTERNET",
+                  desc: "শুধুমাত্র Firebase Analytics-এর স্থায়িত্ব সংক্রান্ত ডায়াগনস্টিক্স এবং আপনি নিজে ট্যাপ করলে প্রাইভেসি পলিসি বা অন্যান্য ওয়েব লিংক খোলার জন্য।"
+                }
+              ]
+            },
+            {
+              id: "analytics",
+              title: "অ্যাপ ডায়াগনস্টিক্স ও Firebase Analytics",
+              paragraphs: [
+                "বিভিন্ন অ্যান্ড্রয়েড ডিভাইসে প্লেব্যাক ত্রুটি শনাক্ত করা, অ্যাপের স্থায়িত্ব বাড়ানো এবং কোন ফিচারগুলো ব্যবহারকারীদের কাছে বেশি দরকারি তা বোঝার জন্য Aura Music Google Firebase Analytics ব্যবহার করে।",
+                "এতে সাধারণ কারিগরি ব্যবহারের তথ্য—যেমন কোন স্ক্রিন খোলা হয়েছে, কোন ফিচার ব্যবহৃত হয়েছে (যেমন Equalizer বা Search), প্লেব্যাক এরর কোড, অ্যাপের ভাষা এবং স্বেচ্ছায় পাঠানো ফিডব্যাক—সামগ্রিক আকারে সংগ্রহ করা হতে পারে।",
+                "Firebase Analytics কখনোই আপনার ব্যক্তিগত অডিও ফাইল, ফাইলের পাথ, সংরক্ষিত লিরিক্স বা ব্যক্তিগত পরিচয় সংগ্রহ বা প্রেরণ করে না। অ্যাপে কোনো থার্ড-পার্টি বিজ্ঞাপন নেটওয়ার্ক বা অ্যাড-ট্র্যাকিং SDK ব্যবহার করা হয় না।"
+              ]
+            },
+            {
+              id: "third-party",
+              title: "তৃতীয় পক্ষের সেবা ও বাহ্যিক লিংক",
+              paragraphs: [
+                "আপনি অ্যাপের ভেতর থেকে কোনো বাহ্যিক লিংক—যেমন এই গোপনীয়তা নীতি বা \"Install More Apps\" (CybroTechnology ওয়েবসাইট)—খুললে সেটি আপনার ডিভাইসের ব্রাউজারে ওপেন হয় এবং সংশ্লিষ্ট ওয়েবসাইটের নিজস্ব নীতিমালা অনুযায়ী পরিচালিত হয়।",
+                "Google Firebase সেবাগুলো Google-এর গোপনীয়তা নীতির অধীনে পরিচালিত হয়, যা আপনি policies.google.com/privacy ঠিকানায় দেখতে পারেন।"
+              ],
+              links: [
+                { label: "Google গোপনীয়তা নীতি", url: FIREBASE_PRIVACY_URL },
+                { label: "CybroTechnology অফিশিয়াল পেজ", url: DEVELOPER_URL }
+              ]
+            },
+            {
+              id: "children",
+              title: "শিশুদের গোপনীয়তা",
+              paragraphs: [
+                "Aura Music-এ কোনো অ্যাকাউন্ট রেজিস্ট্রেশনের প্রয়োজন নেই এবং এটি জেনেশুনে ১৩ বছরের কম বয়সী (বা আপনার অঞ্চলের প্রযোজ্য ন্যূনতম বয়সের) শিশুদের কোনো ব্যক্তিগত তথ্য (যেমন নাম, ইমেইল বা অবস্থান) সংগ্রহ করে না।",
+                "আপনি যদি অভিভাবক হন এবং মনে করেন কোনো শিশু সরাসরি ইমেইলের মাধ্যমে ব্যক্তিগত তথ্য পাঠিয়েছে, তবে অনুগ্রহ করে আমাদের সাথে যোগাযোগ করুন যাতে আমরা তা দ্রুত মুছে ফেলতে পারি।"
+              ]
+            },
+            {
+              id: "rights",
+              title: "আপনার নিয়ন্ত্রণ ও অধিকারসমূহ",
+              paragraphs: [
+                "আপনার ডেটা এবং অ্যাপের অনুমতির ওপর সম্পূর্ণ নিয়ন্ত্রণ সবসময় আপনার হাতেই থাকে:"
+              ],
+              list: [
+                "<strong>অনুমতি পরিবর্তন:</strong> আপনি যেকোনো সময় Android Settings → Apps → Aura Music → Permissions থেকে অডিও স্টোরেজ বা নোটিফিকেশন অনুমতি বন্ধ বা চালু করতে পারেন।",
+                "<strong>অ্যাপ ডেটা ব্যবস্থাপনা:</strong> অ্যাপের ভেতর থেকে সংরক্ষিত লিরিক্স সম্পাদনা বা মুছতে পারেন, লুকানো গান ফিরিয়ে আনতে পারেন অথবা অ্যান্ড্রয়েড App Info থেকে অ্যাপের সব ডেটা পরিষ্কার করতে পারেন।",
+                "<strong>সরাসরি যোগাযোগ:</strong> গোপনীয়তা নীতি বা ডেটা সুরক্ষা সংক্রান্ত যেকোনো প্রশ্নে ডেভেলপার Md Ismail (CybroTechnology)-এর সাথে সরাসরি যোগাযোগ করতে পারেন।"
+              ]
+            },
+            {
+              id: "changes",
+              title: "গোপনীয়তা নীতির পরিবর্তন",
+              paragraphs: [
+                "নতুন ফিচার যুক্ত হলে, আইনি প্রয়োজনে বা অ্যান্ড্রয়েড প্ল্যাটফর্মের পরিবর্তনের সাথে সামঞ্জস্য রাখতে আমরা সময়ে সময়ে এই গোপনীয়তা নীতি আপডেট করতে পারি। কোনো পরিবর্তন হলে এই পৃষ্ঠার শুরুতে কার্যকর তারিখ হালনাগাদ করা হবে।",
+                "আপডেট প্রকাশের পর Aura Music ব্যবহার অব্যাহত রাখলে পরিবর্তিত নীতিমালার প্রতি আপনার সম্মতি বোঝাবে।"
+              ]
+            },
+            {
+              id: "contact",
+              title: "যোগাযোগ করুন",
+              paragraphs: [
+                "Aura Music-এর গোপনীয়তা নীতি সম্পর্কে আপনার কোনো প্রশ্ন, মতামত বা অনুরোধ থাকলে অনুগ্রহ করে ডেভেলপার Md Ismail (CybroTechnology)-এর সাথে যোগাযোগ করুন:"
+              ],
+              isContact: true
+            }
+          ],
+          contactOrg: "Md Ismail — CybroTechnology (Aura Music সাপোর্ট)",
+          contactEmailBtn: "ইমেইল পাঠান",
+          contactCopyBtn: "ইমেইল কপি করুন",
+          contactCopiedMsg: "কপি হয়েছে!",
+          footerCopyright: "© ২০২৬ Md Ismail • CybroTechnology • Aura Music। সর্বস্বত্ব সংরক্ষিত।",
+          footerAppsLink: "CybroTechnology-এর আরও অ্যাপ",
+          backTopBtn: "উপরে ফিরুন ↑"
+        },
+
+        zh: {
+          dir: "ltr",
+          htmlLang: "zh",
+          pageTitle: "隐私政策 — Aura Music",
+          metaDescription: "由 Md Ismail (CybroTechnology) 开发的离线优先 Android 音频播放器 Aura Music 官方隐私政策。",
+          langLabel: "选择语言",
+          brandName: "Aura Music",
+          brandSub: "隐私与数据保护",
+          heroBadge: "官方隐私政策",
+          heroTitle: "Aura Music 隐私政策",
+          heroLead: "您的音乐始终留在您的设备本地。本隐私政策清晰说明了 Aura Music 在 Android 设备上请求哪些权限、如何在本地保存设置与歌词，以及如何保护您的隐私。",
+          effectiveLabel: "生效日期：",
+          effectiveValue: "2026年11月30日",
+          developerLabel: "开发者：",
+          developerValue: "Md Ismail (CybroTechnology)",
+          platformLabel: "平台：",
+          platformValue: "Android（离线音频播放器）",
+          tocTitle: "本页目录",
+          highlights: [
+            {
+              icon: "shield",
+              title: "离线音频始终留存本地",
+              desc: "您的歌曲、播放列表、专辑封面与自定义歌词均存储在设备本地，绝不会上传至任何外部服务器。"
+            },
+            {
+              icon: "lock",
+              title: "无需注册登录",
+              desc: "使用 Aura Music 无需创建账号或密码，也不会请求通讯录、位置、相机或麦克风权限。"
+            },
+            {
+              icon: "pulse",
+              title: "注重隐私的稳定性诊断",
+              desc: "仅通过 Firebase Analytics 收集有限的汇总应用使用情况与防崩溃诊断信息，用于持续提升播放稳定性。"
+            }
+          ],
+          sections: [
+            {
+              id: "overview",
+              title: "概述与适用范围",
+              paragraphs: [
+                "Aura Music 是由 Md Ismail (CybroTechnology) 开发并发布的离线优先本地音频播放器应用。我们致力于让您无需注册账号即可享受内置均衡器、同步歌词、播放列表与桌面小组件带来的纯净音乐体验。",
+                "本隐私政策适用于 Aura Music Android 应用，用于说明应用在设备本地处理的数据类型、可能收集的有限技术诊断信息，以及您对自身数据享有的控制权。"
+              ]
+            },
+            {
+              id: "local-data",
+              title: "本地音频文件与设备存储",
+              paragraphs: [
+                "Aura Music 仅通过 Android 系统的 MediaStore 框架扫描并播放存储在您设备本地的音频曲目。我们绝不会上传、复制、共享或出售您的个人音乐文件与曲库。",
+                "以下数据仅存储在您设备的本地应用存储空间（Android Room 数据库与 DataStore）中："
+              ],
+              list: [
+                "<strong>媒体库索引信息：</strong>歌曲标题、艺术家与专辑名称、时长、专辑封面引用以及播放所需的本地文件 URI。",
+                "<strong>播放列表与收听记录：</strong>自定义歌单、收藏歌曲、最近播放统计、播放队列状态与断点续播位置。",
+                "<strong>歌词与音效设置：</strong>您添加的纯文本或 LRC 同步歌词、隐藏曲目列表、5 段均衡器预设、低音增强、虚拟环绕强度、睡眠定时器、主题及语言偏好。"
+              ],
+              callout: "卸载 Aura Music 将从设备中移除本地保存的应用偏好设置与数据库（具体受您的 Android 系统备份设置影响），但您设备存储中的原始音频文件不会受到任何改动。"
+            },
+            {
+              id: "permissions",
+              title: "我们请求的 Android 权限",
+              paragraphs: [
+                "Aura Music 仅请求发现本地音乐、保持后台连续播放以及应用实时音效所必需的最小系统权限："
+              ],
+              permissions: [
+                {
+                  name: "音频与存储读取权限",
+                  code: "READ_MEDIA_AUDIO / READ_EXTERNAL_STORAGE",
+                  desc: "用于读取设备上的本地音乐文件与元数据，以加载并离线播放您的音乐库。"
+                },
+                {
+                  name: "播放控制通知权限",
+                  code: "POST_NOTIFICATIONS",
+                  desc: "用于在锁屏与通知栏显示媒体播放控制按钮，并在开启时发送新音乐提醒。"
+                },
+                {
+                  name: "后台播放与唤醒锁定",
+                  code: "FOREGROUND_SERVICE_MEDIA_PLAYBACK / WAKE_LOCK",
+                  desc: "确保您在切换其他应用或关闭屏幕后音乐依然流畅播放。"
+                },
+                {
+                  name: "音频效果调节权限",
+                  code: "MODIFY_AUDIO_SETTINGS",
+                  desc: "用于在播放期间启用内置 5 段均衡器、低音增强（Bass Boost）和虚拟环绕（Virtualizer）音效。"
+                },
+                {
+                  name: "网络访问权限",
+                  code: "INTERNET",
+                  desc: "仅用于 Firebase Analytics 稳定性诊断，以及在您主动点击时打开外部网页（例如本隐私政策页面）。"
+                }
+              ]
+            },
+            {
+              id: "analytics",
+              title: "应用诊断与 Firebase Analytics",
+              paragraphs: [
+                "为了排查不同 Android 设备上的播放错误、提升稳定性并了解各功能模块的实用性，Aura Music 集成了 Google Firebase Analytics。",
+                "分析事件仅以汇总形式记录常规技术交互信息，例如页面访问、功能使用情况（如打开均衡器或搜索）、播放错误代码、应用语言设置及用户主动提交的反馈。",
+                "Firebase Analytics 绝不会访问、扫描或传输您的音频文件、文件路径、个人歌词或个人身份信息。本应用不包含任何第三方广告网络或跨应用广告追踪 SDK。"
+              ]
+            },
+            {
+              id: "third-party",
+              title: "第三方服务与外部链接",
+              paragraphs: [
+                "当您在应用内主动点击外部链接（如本隐私政策或“安装更多应用”中的 CybroTechnology 网站）时，页面将在您的系统浏览器中打开，并受相应网站的隐私政策约束。",
+                "Google Firebase 服务遵循 Google 隐私政策，详情请参阅 policies.google.com/privacy。"
+              ],
+              links: [
+                { label: "Google 隐私政策", url: FIREBASE_PRIVACY_URL },
+                { label: "CybroTechnology 官方网站", url: DEVELOPER_URL }
+              ]
+            },
+            {
+              id: "children",
+              title: "儿童隐私保护",
+              paragraphs: [
+                "Aura Music 无需注册账号，也不会主动收集 13 周岁以下儿童（或您所在地区适用法定同意年龄以下的未成年人）的个人身份信息（如姓名、电子邮箱或精确位置）。",
+                "如果您作为监护人认为孩子通过支持邮箱向我们发送了个人信息，请联系我们，我们将及时删除相关通信记录。"
+              ]
+            },
+            {
+              id: "rights",
+              title: "您的隐私控制与选择权",
+              paragraphs: [
+                "您始终对自己的数据与系统权限拥有完全控制权："
+              ],
+              list: [
+                "<strong>管理权限：</strong>您可随时前往“Android 设置 → 应用 → Aura Music → 权限”开启或撤销音频存储与通知权限。",
+                "<strong>管理与清除本地数据：</strong>可在应用内编辑或删除已保存的歌词、取消隐藏曲目、管理歌单，或在 Android 应用信息设置中清除全部应用数据。",
+                "<strong>隐私咨询：</strong>如对本隐私政策或数据处理方式有任何疑问，欢迎随时联系开发者 Md Ismail (CybroTechnology)。"
+              ]
+            },
+            {
+              id: "changes",
+              title: "隐私政策的更新",
+              paragraphs: [
+                "随着新功能的推出、法律法规的变化或 Android 平台要求的调整，我们可能会不时更新本隐私政策。每次更新后，我们都会在本页面顶部标明最新生效日期。",
+                "在更新生效后继续使用 Aura Music，即表示您同意修订后的隐私政策内容。"
+              ]
+            },
+            {
+              id: "contact",
+              title: "联系我们",
+              paragraphs: [
+                "如果您对 Aura Music 的隐私政策有任何问题、建议或请求，请通过以下方式直接联系开发者 Md Ismail (CybroTechnology)："
+              ],
+              isContact: true
+            }
+          ],
+          contactOrg: "Md Ismail — CybroTechnology（Aura Music 支持团队）",
+          contactEmailBtn: "发送邮件",
+          contactCopyBtn: "复制邮箱",
+          contactCopiedMsg: "已复制！",
+          footerCopyright: "© 2026 Md Ismail • CybroTechnology • Aura Music。保留所有权利。",
+          footerAppsLink: "CybroTechnology 的更多应用",
+          backTopBtn: "返回顶部 ↑"
+        },
+
+        ar: {
+          dir: "rtl",
+          htmlLang: "ar",
+          pageTitle: "سياسة الخصوصية — Aura Music",
+          metaDescription: "سياسة الخصوصية الرسمية لتطبيق Aura Music، مشغل الصوتيات المحلي على أندرويد من تطوير Md Ismail (CybroTechnology).",
+          langLabel: "اختر اللغة",
+          brandName: "Aura Music",
+          brandSub: "الخصوصية وحماية البيانات",
+          heroBadge: "سياسة الخصوصية الرسمية",
+          heroTitle: "سياسة الخصوصية لتطبيق Aura Music",
+          heroLead: "موسيقاك تبقى ملكك وعلى جهازك فقط. توضح سياسة الخصوصية هذه بشفافية الأذونات التي يستخدمها تطبيق Aura Music على أندرويد، وكيفية حفظ تفضيلاتك محليًا، وكيف نحافظ على خصوصيتك.",
+          effectiveLabel: "تاريخ السريان:",
+          effectiveValue: "30 نوفمبر 2026",
+          developerLabel: "المطور:",
+          developerValue: "Md Ismail (CybroTechnology)",
+          platformLabel: "المنصة:",
+          platformValue: "أندرويد (مشغل صوتيات بدون إنترنت)",
+          tocTitle: "محتويات الصفحة",
+          highlights: [
+            {
+              icon: "shield",
+              title: "الملفات الصوتية تبقى محلية",
+              desc: "تظل أغانيك وقوائم التشغيل والأغلفة وكلمات الأغاني محفوظة على جهازك فقط ولا يتم رفعها إلى أي خوادم خارجية."
+            },
+            {
+              icon: "lock",
+              title: "لا يتطلب إنشاء حساب",
+              desc: "يعمل التطبيق دون تسجيل دخول أو كلمات مرور، ودون طلب الوصول إلى جهات الاتصال أو الموقع الجغرافي أو الكاميرا أو الميكروفون."
+            },
+            {
+              icon: "pulse",
+              title: "تشخيصات تقنية تحترم الخصوصية",
+              desc: "نستخدم تشخيصات إجمالية محدودة عبر Firebase Analytics لاكتشاف أخطاء التشغيل وتحسين استقرار التطبيق."
+            }
+          ],
+          sections: [
+            {
+              id: "overview",
+              title: "نظرة عامة ونطاق التطبيق",
+              paragraphs: [
+                "تطبيق Aura Music هو مشغل صوتيات محلي يعمل بدون اتصال بالإنترنت من تطوير ونشر Md Ismail (CybroTechnology). تم تصميم التطبيق ليتيح لك الاستماع إلى مكتبتك الصوتية الشخصية مع معادل صوت احترافي وكلمات الأغاني وقوائم التشغيل وأدوات الشاشة الرئيسية دون الحاجة إلى إنشاء حساب.",
+                "تنطبق سياسة الخصوصية هذه على تطبيق Aura Music لنظام أندرويد، وتوضح كيفية تعامل التطبيق مع البيانات المخزنة محليًا على جهازك، والبيانات التشخيصية المحدودة التي قد تُعالج لتحسين الأداء، وحقوقك الكاملة في التحكم."
+              ]
+            },
+            {
+              id: "local-data",
+              title: "الملفات الصوتية المحلية والتخزين على الجهاز",
+              paragraphs: [
+                "يقوم Aura Music بفحص وتشغيل المقاطع الصوتية المخزنة محليًا على جهاز أندرويد الخاص بك عبر نظام MediaStore. نحن لا نقوم أبدًا برفع ملفاتك الصوتية أو نسخها أو مشاركتها أو بيعها.",
+                "يتم حفظ البيانات التالية حصريًا داخل مساحة التخزين المحلية للتطبيق على جهازك (قاعدة بيانات Room وDataStore):"
+              ],
+              list: [
+                "<strong>فهرس المكتبة الصوتية:</strong> عناوين المقاطع، أسماء الفنانين والألبومات، مدة التشغيل، مراجع أغلفة الألبومات، ومعرفات الملفات المحلية اللازمة للتشغيل.",
+                "<strong>قوائم التشغيل وسجل الاستماع:</strong> قوائم التشغيل المخصصة، المقاطع المفضلة، المقاطع المشغلة مؤخرًا، قائمة الانتظار، وموضع التوقف لاستئناف التشغيل.",
+                "<strong>كلمات الأغاني وإعدادات الصوت:</strong> كلمات الأغاني النصية أو المتزامنة (LRC) التي تضيفها، قائمة المقاطع المخفية، إعدادات معادل الصوت خماسي النطاقات، تعزيز الجهير، الصوت المحيطي، مؤقت النوم، المظهر، واللغة."
+              ],
+              callout: "تؤدي إزالة تثبيت تطبيق Aura Music إلى حذف قواعد البيانات والتفضيلات المحلية الخاصة بالتطبيق من جهازك (وفقًا لإعدادات النسخ الاحتياطي لنظام أندرويد)، بينما تبقى ملفاتك الصوتية الأصلية كما هي دون أي تغيير."
+            },
+            {
+              id: "permissions",
+              title: "أذونات أندرويد التي نطلبها",
+              paragraphs: [
+                "يطلب Aura Music فقط الأذونات الضرورية للوصول إلى ملفات الصوت المحلية، واستمرار التشغيل في الخلفية، وتطبيق المؤثرات الصوتية:"
+              ],
+              permissions: [
+                {
+                  name: "الوصول إلى الصوتيات والتخزين",
+                  code: "READ_MEDIA_AUDIO / READ_EXTERNAL_STORAGE",
+                  desc: "لقراءة ملفات الموسيقى المحلية وبياناتها من ذاكرة جهازك وعرضها وتشغيلها بدون إنترنت."
+                },
+                {
+                  name: "إشعارات التحكم بالتشغيل",
+                  code: "POST_NOTIFICATIONS",
+                  desc: "لعرض أزرار التحكم بالصوت على شاشة القفل وشريط الإشعارات، وإرسال تنبيهات الأغاني الجديدة الاختيارية عند تفعيلها."
+                },
+                {
+                  name: "التشغيل في الخلفية ومنع السكون",
+                  code: "FOREGROUND_SERVICE_MEDIA_PLAYBACK / WAKE_LOCK",
+                  desc: "لضمان استمرار تشغيل الموسيقى بسلاسة عند التبديل بين التطبيقات أو إطفاء الشاشة."
+                },
+                {
+                  name: "ضبط المؤثرات الصوتية",
+                  code: "MODIFY_AUDIO_SETTINGS",
+                  desc: "لتشغيل معادل الصوت خماسي النطاقات وتعزيز الجهير (Bass Boost) والمؤثر المحيطي (Virtualizer) أثناء التشغيل."
+                },
+                {
+                  name: "الوصول إلى الشبكة",
+                  code: "INTERNET",
+                  desc: "يُستخدم فقط لتشخيصات استقرار التطبيق عبر Firebase Analytics ولفتح الروابط الخارجية التي تضغط عليها بنفسك مثل هذه الصفحة."
+                }
+              ]
+            },
+            {
+              id: "analytics",
+              title: "تشخيصات التطبيق وFirebase Analytics",
+              paragraphs: [
+                "لاكتشاف أخطاء التشغيل على مختلف أجهزة أندرويد، وتعزيز الاستقرار، وفهم الشاشات والميزات الأكثر فائدة للمستخدمين، يعتمد Aura Music على خدمة Google Firebase Analytics.",
+                "تسجل أحداث التحليل تفاعلات تقنية عامة وإجمالية فقط—مثل زيارات الشاشات، واستخدام الميزات (مثل المعادل أو البحث)، ورموز أخطاء التشغيل، ولغة التطبيق، والملاحظات الطوعية المرسلة داخل التطبيق.",
+                "لا يصل Firebase Analytics أبدًا إلى ملفاتك الصوتية أو مساراتها أو كلمات الأغاني المحفوظة أو هويتك الشخصية، ولا يرسل أيًا منها. كما لا نستخدم أي شبكات إعلانات خارجية أو أدوات تتبع إعلاني."
+              ]
+            },
+            {
+              id: "third-party",
+              title: "خدمات الطرف الثالث والروابط الخارجية",
+              paragraphs: [
+                "عند فتح روابط خارجية من داخل التطبيق—مثل سياسة الخصوصية هذه أو رابط \"تثبيت المزيد من التطبيقات\" الخاص بموقع CybroTechnology—تُفتح تلك الصفحات في متصفح جهازك وتخضع لسياسات الخصوصية الخاصة بها.",
+                "تعمل خدمات Google Firebase بموجب سياسة خصوصية Google، والتي يمكنك مراجعتها عبر الرابط policies.google.com/privacy."
+              ],
+              links: [
+                { label: "سياسة خصوصية Google", url: FIREBASE_PRIVACY_URL },
+                { label: "الموقع الرسمي لـ CybroTechnology", url: DEVELOPER_URL }
+              ]
+            },
+            {
+              id: "children",
+              title: "خصوصية الأطفال",
+              paragraphs: [
+                "لا يتطلب Aura Music أي تسجيل حساب، ولا يجمع عن علم أي معلومات شخصية (مثل الاسم أو البريد الإلكتروني أو الموقع الدقيق) من الأطفال دون سن 13 عامًا أو دون سن الرشد الرقمي المعمول به في منطقتك.",
+                "إذا كنت ولي أمر وتعتقد أن طفلاً قد أرسل معلومات شخصية إلينا عبر البريد الإلكتروني للدعم، يرجى التواصل معنا لنقوم بحذف تلك المراسلات فورًا."
+              ]
+            },
+            {
+              id: "rights",
+              title: "خياراتك وحقوقك في الخصوصية",
+              paragraphs: [
+                "تحتفظ بالتحكم الكامل في بياناتك وأذونات التطبيق في كل وقت:"
+              ],
+              list: [
+                "<strong>إدارة الأذونات:</strong> يمكنك منح أو سحب أذونات التخزين الصوتي والإشعارات في أي وقت من خلال إعدادات أندرويد ← التطبيقات ← Aura Music ← الأذونات.",
+                "<strong>حذف البيانات المحلية:</strong> يمكنك تعديل كلمات الأغاني المحفوظة أو حذفها، وإظهار المقاطع المخفية، وإدارة قوائم التشغيل، أو مسح جميع بيانات التطبيق من إعدادات معلومات التطبيق في أندرويد.",
+                "<strong>الاستفسارات المباشرة:</strong> يمكنك مراسلة المطور Md Ismail (CybroTechnology) في أي وقت لأي استفسار يتعلق بهذه السياسة أو بحماية البيانات."
+              ]
+            },
+            {
+              id: "changes",
+              title: "التعديلات على سياسة الخصوصية",
+              paragraphs: [
+                "قد نقوم بتحديث سياسة الخصوصية هذه من حين لآخر لتعكس الميزات الجديدة أو المتطلبات القانونية أو تحديثات نظام أندرويد. عند إجراء أي تعديل، سنقوم بتحديث تاريخ السريان في أعلى هذه الصفحة.",
+                "إن استمرارك في استخدام تطبيق Aura Music بعد سريان التحديثات يعني موافقتك على السياسة المحدثة."
+              ]
+            },
+            {
+              id: "contact",
+              title: "تواصل معنا",
+              paragraphs: [
+                "إذا كانت لديك أي أسئلة أو ملاحظات أو طلبات متعلقة بالخصوصية لتطبيق Aura Music، يرجى التواصل مباشرة مع المطور Md Ismail (CybroTechnology):"
+              ],
+              isContact: true
+            }
+          ],
+          contactOrg: "Md Ismail — CybroTechnology (دعم Aura Music)",
+          contactEmailBtn: "إرسال بريد إلكتروني",
+          contactCopyBtn: "نسخ البريد",
+          contactCopiedMsg: "تم النسخ!",
+          footerCopyright: "© 2026 Md Ismail • CybroTechnology • Aura Music. جميع الحقوق محفوظة.",
+          footerAppsLink: "المزيد من تطبيقات CybroTechnology",
+          backTopBtn: "العودة للأعلى ↑"
+        },
+
+        es: {
+          dir: "ltr",
+          htmlLang: "es",
+          pageTitle: "Política de Privacidad — Aura Music",
+          metaDescription: "Política de Privacidad oficial de Aura Music, reproductor de audio sin conexión para Android desarrollado por Md Ismail (CybroTechnology).",
+          langLabel: "Seleccionar idioma",
+          brandName: "Aura Music",
+          brandSub: "Privacidad y Protección de Datos",
+          heroBadge: "Política de Privacidad Oficial",
+          heroTitle: "Política de Privacidad de Aura Music",
+          heroLead: "Tu música permanece en tu dispositivo. Esta Política de Privacidad explica con claridad qué permisos solicita Aura Music en Android, cómo se guardan tus preferencias localmente y cómo protegemos tu privacidad.",
+          effectiveLabel: "Fecha de entrada en vigor:",
+          effectiveValue: "30 de noviembre de 2026",
+          developerLabel: "Desarrollador:",
+          developerValue: "Md Ismail (CybroTechnology)",
+          platformLabel: "Plataforma:",
+          platformValue: "Android (Reproductor de Audio Sin Conexión)",
+          tocTitle: "En esta página",
+          highlights: [
+            {
+              icon: "shield",
+              title: "El audio sin conexión permanece local",
+              desc: "Tus canciones, listas, carátulas y letras guardadas permanecen en tu dispositivo y nunca se suben a servidores externos."
+            },
+            {
+              icon: "lock",
+              title: "Sin cuenta ni registro",
+              desc: "Aura Music funciona sin inicio de sesión, contraseñas, acceso a contactos, ubicación GPS, cámara ni micrófono."
+            },
+            {
+              icon: "pulse",
+              title: "Diagnóstico respetuoso con la privacidad",
+              desc: "Usamos diagnósticos técnicos agregados mediante Firebase Analytics para prevenir errores y mantener la reproducción estable."
+            }
+          ],
+          sections: [
+            {
+              id: "overview",
+              title: "Descripción general y alcance",
+              paragraphs: [
+                "Aura Music es una aplicación de reproducción de audio local y sin conexión desarrollada y publicada por Md Ismail (CybroTechnology). Diseñamos Aura Music para que disfrutes de tu biblioteca musical con ecualizador profesional, letras sincronizadas, listas de reproducción y widgets de inicio sin necesidad de crear una cuenta.",
+                "Esta Política de Privacidad se aplica a la aplicación Aura Music para Android y detalla qué datos se gestionan localmente en tu dispositivo, qué información técnica limitada puede procesarse para diagnóstico y qué controles tienes a tu disposición."
+              ]
+            },
+            {
+              id: "local-data",
+              title: "Archivos de audio locales y almacenamiento en el dispositivo",
+              paragraphs: [
+                "Aura Music explora y reproduce únicamente las pistas de audio guardadas localmente en tu dispositivo Android a través del sistema MediaStore. Nunca subimos, copiamos, compartimos ni vendemos tus archivos de música personales.",
+                "Los siguientes datos se almacenan exclusivamente en el almacenamiento local de la aplicación (base de datos Room y DataStore de Android) dentro de tu dispositivo:"
+              ],
+              list: [
+                "<strong>Índice de la biblioteca:</strong> Títulos de canciones, artistas, álbumes, duración, referencias de carátulas y rutas URI locales necesarias para reproducir tu música.",
+                "<strong>Listas y actividad local:</strong> Listas de reproducción personalizadas, favoritos, historial reciente, cola actual y posición de reanudación.",
+                "<strong>Letras y ajustes de sonido:</strong> Letras en texto plano o LRC sincronizadas que añadas, pistas ocultas, ajustes del ecualizador de 5 bandas, refuerzo de graves, virtualizador, temporizador de apagado, tema e idioma."
+              ],
+              callout: "Si desinstalas Aura Music, se eliminarán las preferencias y bases de datos locales de la aplicación (según tu configuración de copia de seguridad de Android). Tus archivos de audio originales en el dispositivo permanecerán intactos."
+            },
+            {
+              id: "permissions",
+              title: "Permisos de Android que solicitamos",
+              paragraphs: [
+                "Aura Music solicita únicamente los permisos estrictamente necesarios para localizar tu música sin conexión, reproducir en segundo plano y aplicar efectos de audio en tiempo real:"
+              ],
+              permissions: [
+                {
+                  name: "Acceso a audio y almacenamiento",
+                  code: "READ_MEDIA_AUDIO / READ_EXTERNAL_STORAGE",
+                  desc: "Permite leer los archivos de audio locales y sus metadatos para cargar y reproducir tu biblioteca sin conexión."
+                },
+                {
+                  name: "Notificaciones de reproducción",
+                  code: "POST_NOTIFICATIONS",
+                  desc: "Muestra los controles multimedia en la pantalla de bloqueo y barra de notificaciones, así como avisos opcionales de nueva música."
+                },
+                {
+                  name: "Reproducción en segundo plano y bloqueo de reposo",
+                  code: "FOREGROUND_SERVICE_MEDIA_PLAYBACK / WAKE_LOCK",
+                  desc: "Mantiene la reproducción fluida al cambiar de aplicación o apagar la pantalla."
+                },
+                {
+                  name: "Control de efectos de audio",
+                  code: "MODIFY_AUDIO_SETTINGS",
+                  desc: "Habilita el ecualizador integrado de 5 bandas, Bass Boost y Virtualizer durante la reproducción."
+                },
+                {
+                  name: "Acceso a la red",
+                  code: "INTERNET",
+                  desc: "Se utiliza únicamente para diagnósticos de estabilidad de Firebase Analytics y para abrir enlaces externos que pulses voluntariamente, como esta Política de Privacidad."
+                }
+              ]
+            },
+            {
+              id: "analytics",
+              title: "Diagnósticos de la app y Firebase Analytics",
+              paragraphs: [
+                "Para detectar errores de reproducción en distintos modelos de Android, mejorar la estabilidad y comprender qué funciones resultan más útiles, Aura Music utiliza Google Firebase Analytics.",
+                "Los eventos analíticos registran interacciones técnicas generales y agregadas —como pantallas visitadas, uso de funciones (por ejemplo, Ecualizador o Búsqueda), códigos de error de reproducción, idioma de la aplicación y comentarios voluntarios enviados dentro de la app—.",
+                "Firebase Analytics nunca accede, analiza ni transmite tus archivos de audio, rutas de almacenamiento, letras guardadas ni tu identidad personal. No integramos redes publicitarias de terceros ni SDK de seguimiento publicitario."
+              ]
+            },
+            {
+              id: "third-party",
+              title: "Servicios de terceros y enlaces externos",
+              paragraphs: [
+                "Cuando abres enlaces externos desde la aplicación —como esta Política de Privacidad o la opción \"Instalar más apps\" hacia el sitio web de CybroTechnology—, dichas páginas se abren en el navegador de tu dispositivo y se rigen por sus propias políticas.",
+                "Los servicios de Google Firebase operan conforme a la Política de Privacidad de Google, disponible en policies.google.com/privacy."
+              ],
+              links: [
+                { label: "Política de Privacidad de Google", url: FIREBASE_PRIVACY_URL },
+                { label: "Sitio oficial de CybroTechnology", url: DEVELOPER_URL }
+              ]
+            },
+            {
+              id: "children",
+              title: "Privacidad infantil",
+              paragraphs: [
+                "Aura Music no requiere registro de cuenta y no recopila deliberadamente datos personales (como nombres, correos electrónicos o ubicación precisa) de menores de 13 años o por debajo de la edad legal de consentimiento digital aplicable en tu región.",
+                "Si eres madre, padre o tutor y crees que un menor nos ha enviado información personal por correo electrónico, contáctanos para eliminar dicha correspondencia de inmediato."
+              ]
+            },
+            {
+              id: "rights",
+              title: "Tus controles y derechos de privacidad",
+              paragraphs: [
+                "Mantienes el control total sobre tus datos y permisos en todo momento:"
+              ],
+              list: [
+                "<strong>Gestionar permisos:</strong> Puedes conceder o revocar los permisos de almacenamiento de audio y notificaciones en cualquier momento desde Ajustes de Android → Aplicaciones → Aura Music → Permisos.",
+                "<strong>Administrar o borrar datos locales:</strong> Puedes editar o eliminar letras guardadas, mostrar pistas ocultas, gestionar listas o borrar todos los datos de la app desde la información de la aplicación en Android.",
+                "<strong>Consultas directas:</strong> Puedes escribir en cualquier momento al desarrollador Md Ismail (CybroTechnology) si tienes preguntas sobre esta Política de Privacidad."
+              ]
+            },
+            {
+              id: "changes",
+              title: "Cambios en esta Política de Privacidad",
+              paragraphs: [
+                "Podemos actualizar esta Política de Privacidad periódicamente para reflejar nuevas funciones, requisitos legales o cambios de la plataforma Android. Cuando se realice una actualización, modificaremos la Fecha de entrada en vigor en la parte superior de esta página.",
+                "El uso continuado de Aura Music después de la publicación de los cambios implica la aceptación de la política actualizada."
+              ]
+            },
+            {
+              id: "contact",
+              title: "Contacto",
+              paragraphs: [
+                "Si tienes preguntas, comentarios o solicitudes relacionadas con la privacidad de Aura Music, ponte en contacto directamente con el desarrollador Md Ismail (CybroTechnology):"
+              ],
+              isContact: true
+            }
+          ],
+          contactOrg: "Md Ismail — CybroTechnology (Soporte de Aura Music)",
+          contactEmailBtn: "Enviar correo",
+          contactCopyBtn: "Copiar correo",
+          contactCopiedMsg: "¡Copiado!",
+          footerCopyright: "© 2026 Md Ismail • CybroTechnology • Aura Music. Todos los derechos reservados.",
+          footerAppsLink: "Más apps de CybroTechnology",
+          backTopBtn: "Volver arriba ↑"
+        }
+      };
+
+      var HIGHLIGHT_ICONS = {
+        shield: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>',
+        lock: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>',
+        pulse: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>'
+      };
+
+      function mapLanguageTag(rawTag) {
+        if (!rawTag || typeof rawTag !== "string") return null;
+        var tag = rawTag.trim().toLowerCase().replace(/_/g, "-");
+        if (!tag) return null;
+
+        if (tag === "en" || tag.indexOf("en-") === 0) return "en";
+        if (tag === "bn" || tag.indexOf("bn-") === 0) return "bn";
+        if (tag === "zh" || tag.indexOf("zh-") === 0) return "zh";
+        if (tag === "ar" || tag.indexOf("ar-") === 0) return "ar";
+        if (tag === "es" || tag.indexOf("es-") === 0) return "es";
+        return null;
+      }
+
+      function mapCountryCodeToLang(rawCountry) {
+        if (!rawCountry || typeof rawCountry !== "string") return null;
+        var cc = rawCountry.trim().toUpperCase();
+        if (cc === "BD") return "bn";
+        if (cc === "CN" || cc === "SG") return "zh";
+        if (
+          cc === "SA" || cc === "AE" || cc === "EG" || cc === "IQ" ||
+          cc === "JO" || cc === "KW" || cc === "QA" || cc === "OM" ||
+          cc === "BH" || cc === "LB" || cc === "MA" || cc === "DZ" ||
+          cc === "TN" || cc === "LY" || cc === "YE" || cc === "SD"
+        ) {
+          return "ar";
+        }
+        if (
+          cc === "ES" || cc === "MX" || cc === "AR" || cc === "CO" ||
+          cc === "CL" || cc === "PE" || cc === "VE" || cc === "EC" ||
+          cc === "GT" || cc === "CU" || cc === "BO" || cc === "DO" ||
+          cc === "HN" || cc === "PY" || cc === "SV" || cc === "NI" ||
+          cc === "CR" || cc === "PA" || cc === "UY"
+        ) {
+          return "es";
+        }
+        return null;
+      }
+
+      function extractRegionFromTag(tag) {
+        if (!tag || typeof tag !== "string") return null;
+        var parts = tag.replace(/_/g, "-").split("-");
+        for (var i = 1; i < parts.length; i++) {
+          if (/^[A-Za-z]{2}$/.test(parts[i])) {
+            return parts[i].toUpperCase();
+          }
+        }
+        return null;
+      }
+
+      function getHostingCountrySignal() {
+        try {
+          var params = new URLSearchParams(window.location.search);
+          var paramCountry = params.get("country") || params.get("region");
+          if (paramCountry) return paramCountry;
+        } catch (e) {}
+
+        var metaCountry = document.querySelector('meta[name="country-code"], meta[name="geo.country"]');
+        if (metaCountry && metaCountry.content) return metaCountry.content;
+
+        if (document.documentElement.dataset && document.documentElement.dataset.country) {
+          return document.documentElement.dataset.country;
+        }
+
+        try {
+          var tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
+          if (tz === "Asia/Dhaka") return "BD";
+          if (tz === "Asia/Shanghai" || tz === "Asia/Chongqing" || tz === "Asia/Urumqi" || tz === "Asia/Harbin") return "CN";
+          if (tz === "Asia/Riyadh" || tz === "Asia/Dubai" || tz === "Africa/Cairo" || tz === "Asia/Baghdad" || tz === "Asia/Kuwait" || tz === "Asia/Qatar") return "SA";
+          if (tz === "Europe/Madrid" || tz === "America/Mexico_City" || tz === "America/Argentina/Buenos_Aires" || tz === "America/Bogota") return "ES";
+        } catch (e) {}
+
+        return null;
+      }
+
+      function detectInitialLanguage() {
+        try {
+          var params = new URLSearchParams(window.location.search);
+          var urlLang = mapLanguageTag(params.get("lang"));
+          if (urlLang && TRANSLATIONS[urlLang]) return urlLang;
+        } catch (e) {}
+
+        try {
+          var saved = localStorage.getItem(STORAGE_KEY);
+          if (saved && TRANSLATIONS[saved]) return saved;
+        } catch (e) {}
+
+        // 1. Browser navigator.languages & navigator.language
+        var navCandidates = [];
+        if (Array.isArray(navigator.languages)) {
+          navCandidates = navCandidates.concat(navigator.languages);
+        }
+        if (navigator.language) navCandidates.push(navigator.language);
+        if (navigator.userLanguage) navCandidates.push(navigator.userLanguage);
+
+        for (var i = 0; i < navCandidates.length; i++) {
+          var matched = mapLanguageTag(navCandidates[i]);
+          if (matched && TRANSLATIONS[matched]) {
+            return matched;
+          }
+        }
+
+        // 2. Regional locale information
+        try {
+          var intlLocale = Intl.DateTimeFormat().resolvedOptions().locale;
+          var intlLang = mapLanguageTag(intlLocale);
+          if (intlLang && TRANSLATIONS[intlLang]) return intlLang;
+          var regionFromLocale = extractRegionFromTag(intlLocale);
+          var regionLang = mapCountryCodeToLang(regionFromLocale);
+          if (regionLang && TRANSLATIONS[regionLang]) return regionLang;
+        } catch (e) {}
+
+        for (var j = 0; j < navCandidates.length; j++) {
+          var tagRegion = extractRegionFromTag(navCandidates[j]);
+          var mappedByRegion = mapCountryCodeToLang(tagRegion);
+          if (mappedByRegion && TRANSLATIONS[mappedByRegion]) return mappedByRegion;
+        }
+
+        // 3. Hosting/environment country signal
+        var hostingLang = mapCountryCodeToLang(getHostingCountrySignal());
+        if (hostingLang && TRANSLATIONS[hostingLang]) return hostingLang;
+
+        // 4. Default English fallback
+        return "en";
+      }
+
+      function renderPolicy(langCode) {
+        var t = TRANSLATIONS[langCode] || TRANSLATIONS.en;
+        var html = document.documentElement;
+        html.lang = t.htmlLang;
+        html.dir = t.dir;
+        document.title = t.pageTitle;
+
+        var metaDesc = document.querySelector('meta[name="description"]');
+        if (metaDesc) metaDesc.setAttribute("content", t.metaDescription);
+
+        var langSelect = document.getElementById("languageSelect");
+        if (langSelect) {
+          langSelect.value = langCode;
+          langSelect.setAttribute("aria-label", t.langLabel);
+        }
+
+        document.getElementById("brandName").textContent = t.brandName;
+        document.getElementById("brandSub").textContent = t.brandSub;
+        document.getElementById("heroBadge").textContent = t.heroBadge;
+        document.getElementById("heroTitle").textContent = t.heroTitle;
+        document.getElementById("heroLead").textContent = t.heroLead;
+        document.getElementById("effectiveLabel").textContent = t.effectiveLabel;
+        document.getElementById("effectiveValue").textContent = t.effectiveValue;
+        document.getElementById("developerLabel").textContent = t.developerLabel;
+        document.getElementById("developerValue").textContent = t.developerValue;
+        document.getElementById("platformLabel").textContent = t.platformLabel;
+        document.getElementById("platformValue").textContent = t.platformValue;
+        document.getElementById("tocTitle").textContent = t.tocTitle;
+
+        // Render Highlights
+        var highlightsEl = document.getElementById("highlightsContainer");
+        highlightsEl.innerHTML = "";
+        t.highlights.forEach(function (item) {
+          var card = document.createElement("div");
+          card.className = "highlight-card";
+
+          var iconBox = document.createElement("div");
+          iconBox.className = "highlight-icon";
+          iconBox.innerHTML = HIGHLIGHT_ICONS[item.icon] || HIGHLIGHT_ICONS.shield;
+
+          var title = document.createElement("h2");
+          title.className = "highlight-title";
+          title.textContent = item.title;
+
+          var desc = document.createElement("p");
+          desc.className = "highlight-desc";
+          desc.textContent = item.desc;
+
+          card.appendChild(iconBox);
+          card.appendChild(title);
+          card.appendChild(desc);
+          highlightsEl.appendChild(card);
+        });
+
+        // Render TOC & Sections
+        var tocListEl = document.getElementById("tocList");
+        var sectionsEl = document.getElementById("policySections");
+        tocListEl.innerHTML = "";
+        sectionsEl.innerHTML = "";
+
+        t.sections.forEach(function (sec, idx) {
+          var numText = String(idx + 1);
+
+          // TOC link
+          var li = document.createElement("li");
+          var a = document.createElement("a");
+          a.className = "toc-link" + (idx === 0 ? " active" : "");
+          a.href = "#" + sec.id;
+          a.textContent = numText + ". " + sec.title;
+          li.appendChild(a);
+          tocListEl.appendChild(li);
+
+          // Policy Section
+          var sectionNode = document.createElement("section");
+          sectionNode.className = "policy-section";
+          sectionNode.id = sec.id;
+
+          var heading = document.createElement("h2");
+          heading.className = "section-title";
+
+          var badge = document.createElement("span");
+          badge.className = "section-num";
+          badge.textContent = numText;
+
+          var titleSpan = document.createElement("span");
+          titleSpan.textContent = sec.title;
+
+          heading.appendChild(badge);
+          heading.appendChild(titleSpan);
+          sectionNode.appendChild(heading);
+
+          if (Array.isArray(sec.paragraphs)) {
+            sec.paragraphs.forEach(function (text) {
+              var p = document.createElement("p");
+              p.textContent = text;
+              sectionNode.appendChild(p);
+            });
+          }
+
+          if (Array.isArray(sec.list)) {
+            var ul = document.createElement("ul");
+            ul.className = "policy-list";
+            sec.list.forEach(function (htmlItem) {
+              var itemLi = document.createElement("li");
+              itemLi.innerHTML = htmlItem;
+              ul.appendChild(itemLi);
+            });
+            sectionNode.appendChild(ul);
+          }
+
+          if (Array.isArray(sec.permissions)) {
+            var grid = document.createElement("div");
+            grid.className = "perm-grid";
+            sec.permissions.forEach(function (perm) {
+              var permCard = document.createElement("div");
+              permCard.className = "perm-item";
+
+              var permName = document.createElement("h3");
+              permName.className = "perm-name";
+              permName.textContent = perm.name;
+
+              var permCode = document.createElement("span");
+              permCode.className = "perm-code";
+              permCode.textContent = perm.code;
+
+              var permDesc = document.createElement("p");
+              permDesc.className = "perm-desc";
+              permDesc.textContent = perm.desc;
+
+              permCard.appendChild(permName);
+              permCard.appendChild(permCode);
+              permCard.appendChild(permDesc);
+              grid.appendChild(permCard);
+            });
+            sectionNode.appendChild(grid);
+          }
+
+          if (Array.isArray(sec.links)) {
+            var linkUl = document.createElement("ul");
+            linkUl.className = "policy-list";
+            sec.links.forEach(function (lnk) {
+              var linkLi = document.createElement("li");
+              var ext = document.createElement("a");
+              ext.href = lnk.url;
+              ext.target = "_blank";
+              ext.rel = "noopener noreferrer";
+              ext.textContent = lnk.label;
+              linkLi.appendChild(ext);
+              linkUl.appendChild(linkLi);
+            });
+            sectionNode.appendChild(linkUl);
+          }
+
+          if (sec.callout) {
+            var calloutEl = document.createElement("div");
+            calloutEl.className = "callout";
+            calloutEl.textContent = sec.callout;
+            sectionNode.appendChild(calloutEl);
+          }
+
+          if (sec.isContact) {
+            var contactBox = document.createElement("div");
+            contactBox.className = "contact-box";
+
+            var details = document.createElement("div");
+            details.className = "contact-details";
+
+            var org = document.createElement("strong");
+            org.textContent = t.contactOrg;
+
+            var mail = document.createElement("span");
+            mail.className = "contact-email";
+            mail.textContent = DEVELOPER_EMAIL;
+
+            details.appendChild(org);
+            details.appendChild(mail);
+
+            var actions = document.createElement("div");
+            actions.className = "contact-actions";
+
+            var emailBtn = document.createElement("a");
+            emailBtn.className = "btn btn-primary";
+            emailBtn.href = "mailto:" + DEVELOPER_EMAIL + "?subject=" + encodeURIComponent("Aura Music Privacy Policy Inquiry");
+            emailBtn.textContent = t.contactEmailBtn;
+
+            var copyBtn = document.createElement("button");
+            copyBtn.type = "button";
+            copyBtn.className = "btn btn-secondary";
+            copyBtn.textContent = t.contactCopyBtn;
+            copyBtn.addEventListener("click", function () {
+              var restoreLabel = function () {
+                copyBtn.textContent = t.contactCopyBtn;
+              };
+              if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(DEVELOPER_EMAIL).then(function () {
+                  copyBtn.textContent = t.contactCopiedMsg;
+                  setTimeout(restoreLabel, 1800);
+                }).catch(fallbackCopy);
+              } else {
+                fallbackCopy();
+              }
+              function fallbackCopy() {
+                var ta = document.createElement("textarea");
+                ta.value = DEVELOPER_EMAIL;
+                ta.setAttribute("readonly", "");
+                ta.style.position = "absolute";
+                ta.style.left = "-9999px";
+                document.body.appendChild(ta);
+                ta.select();
+                try {
+                  document.execCommand("copy");
+                  copyBtn.textContent = t.contactCopiedMsg;
+                  setTimeout(restoreLabel, 1800);
+                } catch (err) {}
+                document.body.removeChild(ta);
+              }
+            });
+
+            actions.appendChild(emailBtn);
+            actions.appendChild(copyBtn);
+            contactBox.appendChild(details);
+            contactBox.appendChild(actions);
+            sectionNode.appendChild(contactBox);
+          }
+
+          sectionsEl.appendChild(sectionNode);
+        });
+
+        document.getElementById("footerCopyright").textContent = t.footerCopyright;
+        document.getElementById("footerAppsLink").textContent = t.footerAppsLink;
+        document.getElementById("backTopBtn").textContent = t.backTopBtn;
+
+        setupScrollSpy();
+      }
+
+      var scrollObserver = null;
+      function setupScrollSpy() {
+        if (scrollObserver) {
+          scrollObserver.disconnect();
+          scrollObserver = null;
+        }
+        var sections = document.querySelectorAll(".policy-section");
+        var links = document.querySelectorAll(".toc-link");
+        if (!("IntersectionObserver" in window) || !sections.length) return;
+
+        scrollObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              var activeId = "#" + entry.target.id;
+              links.forEach(function (link) {
+                if (link.getAttribute("href") === activeId) {
+                  link.classList.add("active");
+                } else {
+                  link.classList.remove("active");
+                }
+              });
+            }
+          });
+        }, {
+          rootMargin: "-18% 0px -65% 0px",
+          threshold: 0
+        });
+
+        sections.forEach(function (sec) {
+          scrollObserver.observe(sec);
+        });
+      }
+
+      document.getElementById("languageSelect").addEventListener("change", function (event) {
+        var chosen = event.target.value;
+        if (TRANSLATIONS[chosen]) {
+          try {
+            localStorage.setItem(STORAGE_KEY, chosen);
+          } catch (e) {}
+          renderPolicy(chosen);
+        }
+      });
+
+      document.getElementById("backTopBtn").addEventListener("click", function () {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+
+      renderPolicy(detectInitialLanguage());
+    })();
+  </script>
+</body>
+</html>
