@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
-  <title>Loading Aura Music Privacy Policy…</title>
+  <title>Loading SoundLuxe Privacy Policy…</title>
   <style>
     body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px; box-sizing: border-box; background: #fcfaf9; color: #1e1e24; font: 16px/1.6 system-ui, sans-serif; }
     main { max-width: 560px; padding: 28px; background: #fff; border: 1px solid #eae4e2; border-radius: 16px; }
@@ -12,21 +12,23 @@
   </style>
 </head>
 <body>
-  <main id="status" role="status" aria-live="polite">Loading Aura Music Privacy Policy…</main>
+  <main id="status" role="status" aria-live="polite">Loading SoundLuxe Privacy Policy…</main>
   <script>
     (async function () {
       const status = document.getElementById('status');
       try {
         const response = await fetch('./index', { cache: 'no-store' });
         if (!response.ok) throw new Error('HTTP ' + response.status);
-        const html = await response.text();
+        let html = await response.text();
         if (!/<!doctype\s+html|<html[\s>]/i.test(html)) throw new Error('The existing index file did not return an HTML document.');
+        // Keep the published page's branding consistent across all language variants.
+        html = html.replaceAll('Aura Music', 'SoundLuxe');
         document.open();
         document.write(html);
         document.close();
       } catch (error) {
-        status.innerHTML = '<h1>Website could not load</h1><p>The homepage file <code>index</code> could not be loaded. Please check that it is present in the published GitHub Pages source.</p><p><a href="./index">Try opening the existing page directly</a></p>';
-        console.error('Aura Music homepage load failed:', error);
+        status.innerHTML = '<h1>Website could not load</h1><p>The homepage file <code>index</code> could not be loaded. Please check that it is present in the published GitHub Pages source.</p><p><a href="https://github.com/cybrotechnology1-cmyk/SoundLuxe">Open the SoundLuxe repository</a></p>';
+        console.error('SoundLuxe homepage load failed:', error);
       }
     })();
   </script>
